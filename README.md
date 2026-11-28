@@ -18,7 +18,7 @@ Build or redeploy:
     python3 tools/build.py            # pulls the catalogue first (tools/pull_catalogue.py), then builds the board
     python3 tools/bundle_preview.py   # bundles public/ into worker/preview.js for the preview Worker
 
-`tools/pull_catalogue.py` reads the catalogue API (`kind=email`), else the catalogue's record index (`unclehowell/cedwyn`,
+`tools/pull_catalogue.py` reads the catalogue API (`kind=email`), else the catalogue's record index (`unclehowell/bucklerfamily-estate`,
 `data/core/records/emails/index.json`, ref `CATALOGUE_REF`, default `main`), else keeps the last pull and marks it stale.
 The data in this branch was built with `CATALOGUE_REF=catalogue-emails-v0.4.0` (the catalogue pull request), so its links open the catalogue preview;
 once that pull request is merged, a plain `python3 tools/build.py` pulls from `main`.
