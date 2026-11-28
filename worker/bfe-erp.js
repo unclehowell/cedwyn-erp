@@ -1,5 +1,5 @@
 // bfe-erp 1.0.0 — serves https://bucklerfamily.estate/erp/ from unclehowell/cedwyn-erp main, folder public/ (raw, edge-cached 5 min),
-// falling back to the preview Worker (service binding PREVIEW) if GitHub does not answer. Stop-gap until cedwyn#554 registers /erp/
+// falling back to the preview Worker (service binding PREVIEW) if GitHub does not answer. Stop-gap until the estate build registers /erp/
 // in the estate build; then delete the two routes (see work/cedwyn-erp/GO-LIVE.md). — Sion's Tab agent
 const VERSION = '1.0.0';
 const RAW = 'https://raw.githubusercontent.com/unclehowell/cedwyn-erp/main/public';
