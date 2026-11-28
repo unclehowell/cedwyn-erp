@@ -3,7 +3,7 @@
 The catalogue is the single source of truth for emails: each message is a catalogue record (kind email, EM-0001 …).
 The ERP keeps metadata only — id, date and time, direction, correspondent, subject line, thread, the request's evidence
 record (EV-…), attachment count — and links to the catalogue record page. No email text is copied here.
-Order: the catalogue API (kind=email), else the catalogue's own record index (unclehowell/cedwyn,
+Order: the catalogue API (kind=email), else the catalogue's own record index (unclehowell/bucklerfamily-estate,
 data/core/records/emails/index.json at CATALOGUE_REF, default main), else the last pull is kept and marked stale.
 Run on every build or redeploy: python3 tools/pull_catalogue.py (tools/build.py runs it first).   — Cedwyn editors"""
 import json, os, pathlib, urllib.request, datetime as dt, time
